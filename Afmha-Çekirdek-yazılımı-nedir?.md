@@ -1,0 +1,11 @@
+Afmha Çekirdeği PHP dilinde şuanda 26 fonksiyondan oluşan bir programlama yazılımı.Kendiniz geliştireceğiniz yazılımlar için fonksiyon çekirdeği olarak kullanmanız için tasarlanmış bir yazılımdır.Her ay yeni kararlı sürümü ve her hafta güncellemeler yayınlanacak.
+
+# Sürümler
+
+## Kararlı Sürümler
+Şuan yayınlanan kararlı sürüm yok.
+
+## Ara Sürümler
+2. Afmha Çekirdek v0.26 (25 Temmuz 2015)
+1. Afmha Çekirdek v0.16 (15 Haziran 2015)
+0. Afmha Çekirdek v0.14 (2 Haziran 2015)
