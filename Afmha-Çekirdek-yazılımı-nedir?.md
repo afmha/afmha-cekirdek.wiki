@@ -6,6 +6,7 @@ Afmha Çekirdeği PHP dilinde şuanda 29 fonksiyondan oluşan bir programlama ya
 Şuan yayınlanan kararlı sürüm yok.
 
 ## Ara Sürümler
+4. Afmha Çekirdek v0.30 (01 Ağustos 2015)
 3. Afmha Çekirdek v0.29 (01 Ağustos 2015)
 2. Afmha Çekirdek v0.26 (25 Temmuz 2015)
 1. Afmha Çekirdek v0.16 (15 Haziran 2015)
