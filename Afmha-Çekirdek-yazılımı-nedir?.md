@@ -1,4 +1,4 @@
-Afmha Çekirdeği PHP dilinde şuanda 29 fonksiyondan oluşan bir programlama yazılımı.Kendiniz geliştireceğiniz yazılımlar için fonksiyon çekirdeği olarak kullanmanız için tasarlanmış bir yazılımdır.Her ay yeni kararlı sürümü ve her hafta güncellemeler yayınlanacak.
+**Afmha Çekirdeği** **PHP **dilinde şuanda **32** fonksiyondan oluşan bir programlama yazılımı.Kendiniz geliştireceğiniz yazılımlar için fonksiyon çekirdeği olarak kullanmanız için tasarlanmış bir yazılımdır.Her ay yeni kararlı sürümü ve her hafta güncellemeler yayınlanacak.
 
 # Sürümler
 
