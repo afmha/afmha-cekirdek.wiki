@@ -12,3 +12,9 @@ Normal bir sayının üstünü alma:
 
 10 üssü -2:
 `ust("10","-5");`
+
+## Yüzdelik Hesaplama
+Yüzdelik hesaplama işlemi v0.33 ile birlikte gelen yeni bir özellik.Fonksiyon dışarı bir değer döndürür ve bu değeri echo ile ekrana yazabilirsiniz.
+
+24 sayısında 2 sayısının yüzdelik değer:
+`echo $hm->yuzde_al(24,2);`
