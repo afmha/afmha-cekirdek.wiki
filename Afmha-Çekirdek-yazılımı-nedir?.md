@@ -6,6 +6,7 @@
 Şuan yayınlanan kararlı sürüm yok.
 
 ## Ara Sürümler
+10. Afmha Çekirdek v0.51 (12 Eylül 2015)
 9. Afmha Çekirdek v0.46 (10 Eylül 2015)
 8. Afmha Çekirdek v0.37 (24 Ağustos 2015)
 7. Afmha Çekirdek v0.33 (19 Ağustos 2015)
